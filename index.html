@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Service Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box">
+        <header>
+            <h1> Restaurant Feedback Form</h1>
+            <p> Thank you for taking to help us improve! </p>
+        </header>
+        <div class="form">
+            <form>
+                <label> Name: </label>
+                <input type="text" placeholder="Please Enter Your Name">
+                <label> Email: </label>
+                <input type="email" placeholder="Please Enter Email Address">
+                <label> Age(Optional):</label>
+                <input type="number" placeholder="Please Enter Your Age">
+                <label> How Many of You Were Dining? </label>
+                <select>
+                    <option> Select Your Group Size </option>
+                    <option> 1 </option>
+                    <option> 2 </option>
+                    <option> 3-5 </option>
+                    <option> 6+ </option>
+                </select>
+                <label> Would You Recommend Our Restaurant to a Friend or Family? </label>
+                <label><input type="radio" name="recommend"> Maybe</label> 
+                <label><input type="radio" name="recommend"> Definately</label> 
+                <label><input type="radio" name="recommend"> Not Sure</label>
+                <label> What is Your Favorite Feature of Our Restaurant? </label>
+                <select>
+                    <option> Select Your Option</option>
+                    <option> Food </option>
+                    <option> Ambience </option>
+                    <option> Service </option>
+                    <option> Price </option>
+                </select> 
+                <label>What would you like to see improved? (Check all that apply)</label>
+                <label><input type="checkbox"> Food </label>
+                <label><input type="checkbox"> Ambience </label>
+                <label><input type="checkbox"> Service Time </label>
+                <label><input type="checkbox"> Service Quality </label>
+                <label><input type="checkbox"> Menu </label>
+                <label><input type="checkbox"> Prices and Offers </label>
+                <label> Any Comments or Suggestions? </label>
+                <textarea placeholder="Enter Your Feedback Here" cols="30" rows="5"></textarea>
+                <button> Submit </button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

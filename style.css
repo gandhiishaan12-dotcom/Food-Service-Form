@@ -1,0 +1,53 @@
+body{
+    background-image: url("https://hips.hearstapps.com/hmg-prod/images/interior-maindiningroom-daylight-photog-evan-sung-09292923-65ce9664e78c2.jpg?crop=0.668xw:1.00xh;0.183xw,0&resize=1200:*");
+    background-position: center;
+    background-size: cover;
+    padding: 0px;
+    margin: 0px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.box{
+    width: 700px;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+header{
+    background-color: rgba(255, 0, 0, 0.5);
+    text-align: center;
+    border-radius: 10px;
+    padding: 10px;
+}
+label{
+    display: block;
+    margin-top: 10px;
+    font-size: 18px;
+}
+h1{
+    font-size: 40px;
+    margin: 0;
+}
+p{
+    font-size: 25px;
+    margin: 5px 0;
+    font-style: italic;
+}
+input[type="text"], [type="email"], [type="number"], select, textarea{
+    margin-top: 5px;
+    width: 100%;
+    border: none;
+    font-size: 15px;
+    outline: none
+}
+button{
+    background-color: cornflowerblue;
+    border-radius: 5px;
+    padding: 15px 35px;
+    text-align: center;
+    margin-left: 300px;
+}
